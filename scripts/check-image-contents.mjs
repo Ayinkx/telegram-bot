@@ -175,7 +175,6 @@ export function isIgnored(relativePath, rules) {
 export function isIgnoredByRepo(relativePath) {
   return isIgnored(relativePath, parseDockerignore(readFileSync(DEFAULT_DOCKERIGNORE_PATH, "utf8")));
 }
-}
 
 /**
  * Normalize an image path for matching.

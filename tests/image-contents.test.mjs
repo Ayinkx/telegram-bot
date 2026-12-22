@@ -1,3 +1,4 @@
+// hermetic-data: allow (asserts .dockerignore patterns as strings; never reads or writes data/)
 /**
  * Container image content guard (issue #1344).
  *

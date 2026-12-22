@@ -80,9 +80,13 @@ export {
 } from "./commands/runtime.js";
 export {
   aboutMessage,
+  activityCommand,
+  activityWindow,
   categoriesMessage,
   eventsMessage,
   eventsPage,
+  resolveActivityEvents,
+  toActivityEvent,
   helpMessage,
   contractsMessage,
   healthMessage,
